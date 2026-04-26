@@ -1,0 +1,17 @@
+# Build output
+build/
+
+# Compiled object files
+*.o
+*.d
+
+# Executables
+*.out
+*.exe
+traffic_simulation
+
+# IDE / Editor files
+.vscode/
+*.swp
+*.swo
+.DS_Store
